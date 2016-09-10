@@ -6,7 +6,10 @@ Project name: "A framework to evaluate profiles from DNA-binding site collection
 
 Our challenge here is to present a software framework allowing users to evaluate representation of a given motif (pattern) in a set of DNA sequences. These sequences are "peaks" from a ChIP-seq assay. In general, these peaks can represent the approximate location (site) where a transcription factor (TF), which is type of protein, will bind to regulate transcription of a gene. These are known as Transcription Factor Binding Sites.
 
-On one part, we have repositories of ChIP-seq assays. You can expect to find: 1) The peaks (encoded by a list of tab-separated values as .bed file). The .bed file contains a chromosome, start location and end location for the peak. 2) The target of the experiment, representing the TF of interest. 3) Additional metadata, such as the tissue/cell line used in the assay, the organism, the experiment authors etc.
+On one part, we have repositories of ChIP-seq assays. You can expect to find:  
+1) The peaks (encoded by a list of tab-separated values as .bed file). The .bed file contains a chromosome, start location and end location for the peak.  
+2) The target of the experiment, representing the TF of interest.  
+3) Additional metadata, such as the tissue/cell line used in the assay, the organism, the experiment authors etc.  
 
 ## Bed file example
 

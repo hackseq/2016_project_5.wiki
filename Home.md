@@ -14,9 +14,9 @@ On one part, we have repositories of ChIP-seq assays. You can expect to find:
 ## Bed file example
 
 `#CHROMOSOME  START  STOP  NAME	STRAND`  
-`chr1  164404  173864  ENST00000466557.1       0       -       `
+`chr1  164404  173864  ENST00000466557.1       0       -       `  
 `chr1  235855  267253  ENST00000424587.1       0       -       `  
-`chr1  317810  328455  ENST00000426316.1       0       +       `  
+`chr1  317810  328455  ENST00000426316.1       0       +       `    
 
 See more at: https://genome.ucsc.edu/FAQ/FAQformat.html#format1
 

@@ -2,6 +2,14 @@ Welcome to the 2016_project_5 wiki!
 
 Project name: "A framework to evaluate profiles from DNA-binding site collections represented in peak sequences from ChIP-Seq assays."
 
+Team members: Remember to fill in the survey of interests! https://goo.gl/forms/lp3GKNxwpe1Oxd2I2
+
+## Questions
+We're looking for some biological questions we can answer using our tools. Current ideas include:
+
+-How to transcription factor binding genes differ across tissue, cell types and states?  
+-Comparing transcription factor binding sites with histone marks and methylation signatures. 
+
 # Introduction
 
 Our challenge here is to present a software framework allowing users to evaluate representation of a given motif (pattern) in a set of DNA sequences. These sequences are "peaks" from a ChIP-seq assay. In general, these peaks can represent the approximate location (site) where a transcription factor (TF), which is type of protein, will bind to regulate transcription of a gene. These are known as Transcription Factor Binding Sites.

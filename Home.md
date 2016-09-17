@@ -7,8 +7,8 @@ Team members: Remember to fill in the survey of interests! https://goo.gl/forms/
 ## Questions
 We're looking for some biological questions we can answer using our tools. Current ideas include:
 
--[How to transcription factor binding genes differ across tissue, cell types and states?](https://github.com/hackseq/2016_project_5/wiki/How-to-transcription-factor-binding-genes-differ-across-tissue,-cell-types-and-states%3F)
--[Comparing transcription factor binding sites with histone marks and methylation signatures. 
+* [How to transcription factor binding genes differ across tissue, cell types and states?](https://github.com/hackseq/2016_project_5/wiki/How-to-transcription-factor-binding-genes-differ-across-tissue,-cell-types-and-states%3F)  
+* [Comparing transcription factor binding sites with histone marks and methylation signatures. 
 ](https://github.com/hackseq/2016_project_5/wiki/Comparing-transcription-factor-binding-sites-with-histone-marks-and-methylation-signatures.) 
 
 # Introduction
